@@ -224,8 +224,8 @@ importers:
         specifier: 2.7.0
         version: 2.7.0
       i18next-http-backend:
-        specifier: 4.1.0
-        version: 4.1.0
+        specifier: 4.1.1
+        version: 4.1.1
       isbot:
         specifier: 5.2.3
         version: 5.2.3
@@ -2022,8 +2022,8 @@ packages:
   i18next-fs-backend@2.7.0:
     resolution: {integrity: sha512-CUfthmimGMcpLujpZXrVl3aF2Ra/cdYhoA0Ep+PckOk0N8jhwGGDNsrB2WM5CR4i66nYQPJoWR8YzsUrohuqKw==}
 
-  i18next-http-backend@4.1.0:
-    resolution: {integrity: sha512-OY3KA8s6WUfUCviw+6VA79148bYaws+FEOZD6MNeZ8Tw1ocfu1j1Qp3ROYNMikzNv1gyTBgzHbWMP/rfZDSp1g==}
+  i18next-http-backend@4.1.1:
+    resolution: {integrity: sha512-YgstcbFO+J9IriPLi36CqO1WxUQlq1mauQD4PED6DEATMwM9prHe/Soz3/CGWxpUyOa8y4WrrfOsWdBKHhk22w==}
     engines: {node: '>=18'}
 
   i18next@27.2.2:
@@ -4943,7 +4943,7 @@ snapshots:
 
   i18next-fs-backend@2.7.0: {}
 
-  i18next-http-backend@4.1.0: {}
+  i18next-http-backend@4.1.1: {}
 
   i18next@27.2.2(typescript@7.0.2):
     optionalDependencies:
