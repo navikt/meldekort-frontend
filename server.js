@@ -7,6 +7,7 @@ import morgan from "morgan";
 
 
 export const app = express();
+app.set("trust proxy", 1);
 
 const basePath = process.env.BASE_PATH || "/felles-meldekort";
 const port = process.env.PORT || 8080;
