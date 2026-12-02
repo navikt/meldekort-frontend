@@ -234,8 +234,8 @@ importers:
         specifier: 8.3.1
         version: 8.3.1
       i18next-fs-backend:
-        specifier: 2.7.1
-        version: 2.7.1
+        specifier: 2.7.3
+        version: 2.7.3
       i18next-http-backend:
         specifier: 4.1.1
         version: 4.1.1
@@ -2032,8 +2032,8 @@ packages:
   i18next-browser-languagedetector@8.3.1:
     resolution: {integrity: sha512-W7dfKWlmaxuy5zsKsu8vKm7SQ0R6T1Tw7XRMKCh3bt98q9m5Q73GKF1PiqtvcwzC+AZvfUCugbfcIYQkDfHeAg==}
 
-  i18next-fs-backend@2.7.1:
-    resolution: {integrity: sha512-zJRUYdAggHqQNvDIb7byYjjiBpU1tVACvTD21Xkq+aiZFyKTdc4HJxXo/10nNjszdHCQHWWzbE0hTXmbpH8ErQ==}
+  i18next-fs-backend@2.7.3:
+    resolution: {integrity: sha512-VEiKwfe4CYKh2LCOtdEWAIS63Z2Gyus22HDHzuiRzeTqArewBXNOJrX5G8WOZxm9qE1BNj0ejiqPirQoST8DtQ==}
 
   i18next-http-backend@4.1.1:
     resolution: {integrity: sha512-YgstcbFO+J9IriPLi36CqO1WxUQlq1mauQD4PED6DEATMwM9prHe/Soz3/CGWxpUyOa8y4WrrfOsWdBKHhk22w==}
@@ -4951,7 +4951,7 @@ snapshots:
     dependencies:
       '@babel/runtime': 7.29.15
 
-  i18next-fs-backend@2.7.1: {}
+  i18next-fs-backend@2.7.3: {}
 
   i18next-http-backend@4.1.1: {}
 
