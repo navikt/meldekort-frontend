@@ -42,7 +42,7 @@
     "react-dom": "19.3.1",
     "react-i18next": "18.0.3",
     "react-router": "8.5.3",
-    "remix-i18next": "8.0.0",
+    "remix-i18next": "8.0.1",
     "source-map-support": "0.5.21"
   },
   "devDependencies": {

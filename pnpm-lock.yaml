@@ -264,8 +264,8 @@ importers:
         specifier: 8.5.3
         version: 8.5.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       remix-i18next:
-        specifier: 8.0.0
-        version: 8.0.0(i18next@27.2.10(typescript@7.0.2))(react-router@8.5.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
+        specifier: 8.0.1
+        version: 8.0.1(i18next@27.2.10(typescript@7.0.2))(react-router@8.5.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
       source-map-support:
         specifier: 0.5.21
         version: 0.5.21
@@ -2499,11 +2499,11 @@ packages:
     resolution: {integrity: sha512-dYqgNSZbDwkaJ2ceRd9ojCGjBq+mOm9LmtXnAnEGyHhN/5R7iDW2TRw3h+o/jCFxus3P2LfWIIiwowAjANm7IA==}
     engines: {node: '>= 0.4'}
 
-  remix-i18next@8.0.0:
-    resolution: {integrity: sha512-+QbCBo3VP6JH2zCbPoRPhgYErY89vDnr4Sy66tlzANwyRnEIHEA2o6HlEuz0iCoDn9f8I88cknNrHGsc4n77zg==}
+  remix-i18next@8.0.1:
+    resolution: {integrity: sha512-dkXPXcWUEluC/egtYKV3XcrAaYSRd9GkC9anCwR2W3yPU6Ddpn+CjFHhzwrt2dKjdctufBj5fugu/0yhTg1o7Q==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      i18next: ^24.0.0 || ^25.0.0 || ^26.0.0
+      i18next: ^24.0.0 || ^25.0.0 || ^26.0.0 || ^27.0.0
       react-router: ^8.0.0
 
   resolve@2.0.0-next.7:
@@ -5208,7 +5208,7 @@ snapshots:
       gopd: 1.2.0
       set-function-name: 2.0.2
 
-  remix-i18next@8.0.0(i18next@27.2.10(typescript@7.0.2))(react-router@8.5.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)):
+  remix-i18next@8.0.1(i18next@27.2.10(typescript@7.0.2))(react-router@8.5.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)):
     dependencies:
       i18next: 27.2.10(typescript@7.0.2)
       react-router: 8.5.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
