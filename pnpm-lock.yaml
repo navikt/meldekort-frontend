@@ -189,8 +189,8 @@ importers:
         specifier: 8.24.0
         version: 8.24.0
       '@navikt/ds-css':
-        specifier: 8.23.2
-        version: 8.23.2
+        specifier: 8.24.0
+        version: 8.24.0
       '@navikt/ds-react':
         specifier: 8.24.0
         version: 8.24.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -607,8 +607,8 @@ packages:
     resolution: {integrity: sha512-bopCvqEogyFcmrJiBxK/Mr25d6yPKF7GR36MGrJqiHCPJYf1rDu6lK4cpooTG4Q//D/1xTkHRom8ZH5BI6dTew==, tarball: https://npm.pkg.github.com/download/@navikt/analytics-types/0.0.9/5919241a6dbb782eb101fff3234ce5c36d16e942}
     engines: {node: '>=20.0.0', npm: '>=9.0.0'}
 
-  '@navikt/ds-css@8.23.2':
-    resolution: {integrity: sha512-rpENJsItsRplriuvuipTQDPF/JKgp2Vmp1940nCUcnN+V/++DvQ9jFUXJ1YsQoysaJF6Fl8oMSI1rNn2eVZVZA==, tarball: https://npm.pkg.github.com/download/@navikt/ds-css/8.23.2/33564fb91d614933a702d75f70301ef0139a1885}
+  '@navikt/ds-css@8.24.0':
+    resolution: {integrity: sha512-3ZOiD48WtJ7pXQopVN2KSYDREY5qO1D7xWFj6X8vNRDTYHgw51N2Oq07OEe9sNcDjvJd/sk5rD3NET+Hq/4bBw==, tarball: https://npm.pkg.github.com/download/@navikt/ds-css/8.24.0/cf2dd5efd2a710d99e55b9796e81f881661ed5e7}
 
   '@navikt/ds-react@8.24.0':
     resolution: {integrity: sha512-WHdw1SmYVKZxZzI7ybVszk/DcQn4lDSVqNQ5n94I2fY2ewCzpZUDgEzjtG82kSVdi6Eoe/CNYCmYbL7evYQLCw==, tarball: https://npm.pkg.github.com/download/@navikt/ds-react/8.24.0/ab253d5e8c337ed7eb30a24a66339204b15dc825}
@@ -3260,7 +3260,7 @@ snapshots:
 
   '@navikt/analytics-types@0.0.9': {}
 
-  '@navikt/ds-css@8.23.2': {}
+  '@navikt/ds-css@8.24.0': {}
 
   '@navikt/ds-react@8.24.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
