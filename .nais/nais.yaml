@@ -59,7 +59,7 @@ spec:
       rules:
         - application: meldekort-api{{ dashEnv }}
         - application: nav-dekoratoren
-          namespace: personbruker
+          namespace: navno
   idporten:
     enabled: true
     sidecar:
