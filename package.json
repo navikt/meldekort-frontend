@@ -59,7 +59,7 @@
     "@types/source-map-support": "0.5.10",
     "@vitejs/plugin-react": "6.3.1",
     "@vitest/coverage-istanbul": "5.1.2",
-    "chokidar": "6.0.0",
+    "chokidar": "6.0.1",
     "eslint": "10.16.0",
     "eslint-config-prettier": "10.2.0",
     "eslint-plugin-jsx-a11y": "6.10.2",
