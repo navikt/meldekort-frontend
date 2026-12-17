@@ -196,7 +196,7 @@ importers:
         version: 8.24.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@navikt/nav-dekoratoren-moduler':
         specifier: 5.0.0
-        version: 5.0.0(html-react-parser@6.1.11(@types/react@19.3.3)(react@19.3.1))(react@19.3.1)
+        version: 5.0.0(html-react-parser@6.1.12(@types/react@19.3.3)(react@19.3.1))(react@19.3.1)
       '@navikt/oasis':
         specifier: 4.2.3
         version: 4.2.3
@@ -225,8 +225,8 @@ importers:
         specifier: 9.0.0
         version: 9.0.0(@prometheus-io/client@0.16.1)
       html-react-parser:
-        specifier: 6.1.11
-        version: 6.1.11(@types/react@19.3.3)(react@19.3.1)
+        specifier: 6.1.12
+        version: 6.1.12(@types/react@19.3.3)(react@19.3.1)
       i18next:
         specifier: 27.2.11
         version: 27.2.11(typescript@7.0.2)
@@ -1921,8 +1921,8 @@ packages:
   hookified@2.2.0:
     resolution: {integrity: sha512-p/LgFzRN5FeoD3DLS6bkUapeye6E4SI6yJs6KetENd18S+FBthqYq2amJUWpt5z0EQwwHemidjY5OqJGEKm5uA==}
 
-  html-dom-parser@8.0.2:
-    resolution: {integrity: sha512-UnUW0rcyfkYo9OCgeo+5Pzc4lRaifZB4h8RlGRwYIJmEz97Q3OKIYhNVXhG53jmNKWvBrq9n4ZzZIZAECnatSw==}
+  html-dom-parser@8.1.0:
+    resolution: {integrity: sha512-/OSpl0BnMz+6d5cwW+uTBOg0oRc9QY+AgF42NQc5UysgbwQ9ju8tMdqPiRHOLmuaHm0ig2IwGL8OJgf9S5WJSA==}
 
   html-encoding-sniffer@7.0.0:
     resolution: {integrity: sha512-UikN5yr7xsCDAq87Or5or0PAlD3HJJOKVzM05az588WnpDJ4Ux7a2A53Qi6gofGg2/EtvF/H4hCi/TXfCW4Y6w==}
@@ -1931,8 +1931,8 @@ packages:
   html-parse-stringify@4.0.1:
     resolution: {integrity: sha512-0zHsZJrK7S3K2aucXWL6ycoYJ/iNtIcFHC/nYQgFklPtrv5LpJctIiSCroWZWeuoXvuyFdzp6KzjJQ+OT5MfFw==}
 
-  html-react-parser@6.1.11:
-    resolution: {integrity: sha512-cAV+oyoVNrpWVraKfHnMsGqcXLv7YciJIYVd6NqkZa6MjqwshrJo//v2iyoE9Sb4LlIi7wnVjAsbAvIsFgR+fA==}
+  html-react-parser@6.1.12:
+    resolution: {integrity: sha512-fmOAhmIK7OvPJA2IQ6/BX0j3nzI1vB0oRYFH+u99vWr4zY0UHiRtBVWmma03D2TJ3kxD8FXbGTXYes7SHSfU3w==}
     peerDependencies:
       '@types/react': 0.14 || 15 || 16 || 17 || 18 || 19
       react: 0.14 || 15 || 16 || 17 || 18 || 19
@@ -3385,11 +3385,11 @@ snapshots:
 
   '@navikt/ds-tokens@8.24.0': {}
 
-  '@navikt/nav-dekoratoren-moduler@5.0.0(html-react-parser@6.1.11(@types/react@19.3.3)(react@19.3.1))(react@19.3.1)':
+  '@navikt/nav-dekoratoren-moduler@5.0.0(html-react-parser@6.1.12(@types/react@19.3.3)(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@navikt/analytics-types': 0.0.13
       csp-header: 6.4.0
-      html-react-parser: 6.1.11(@types/react@19.3.3)(react@19.3.1)
+      html-react-parser: 6.1.12(@types/react@19.3.3)(react@19.3.1)
       js-cookie: 3.0.8
       react: 19.3.1
 
@@ -4716,7 +4716,7 @@ snapshots:
 
   hookified@2.2.0: {}
 
-  html-dom-parser@8.0.2:
+  html-dom-parser@8.1.0:
     dependencies:
       domhandler: 6.0.1
       htmlparser2: 12.0.0
@@ -4729,10 +4729,10 @@ snapshots:
 
   html-parse-stringify@4.0.1: {}
 
-  html-react-parser@6.1.11(@types/react@19.3.3)(react@19.3.1):
+  html-react-parser@6.1.12(@types/react@19.3.3)(react@19.3.1):
     dependencies:
       domhandler: 6.0.1
-      html-dom-parser: 8.0.2
+      html-dom-parser: 8.1.0
       react: 19.3.1
       react-property: 2.0.2
       style-to-js: 2.0.2
