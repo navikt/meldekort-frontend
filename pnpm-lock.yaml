@@ -243,8 +243,8 @@ importers:
         specifier: 5.2.5
         version: 5.2.5
       jsdom:
-        specifier: 31.2.0
-        version: 31.2.0
+        specifier: 31.3.0
+        version: 31.3.0
       luxon:
         specifier: 3.7.2
         version: 3.7.2
@@ -350,7 +350,7 @@ importers:
         version: 8.4.2(@types/node@26.6.11)
       vitest:
         specifier: 5.1.2
-        version: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.11)(@vitest/coverage-istanbul@5.1.2)(jsdom@31.2.0)(msw@3.0.10(@types/node@26.6.11)(typescript@7.0.2)(vite@8.4.2(@types/node@26.6.11)))(vite@8.4.2(@types/node@26.6.11))
+        version: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.11)(@vitest/coverage-istanbul@5.1.2)(jsdom@31.3.0)(msw@3.0.10(@types/node@26.6.11)(typescript@7.0.2)(vite@8.4.2(@types/node@26.6.11)))(vite@8.4.2(@types/node@26.6.11))
 
 packages:
 
@@ -1409,6 +1409,9 @@ packages:
     resolution: {integrity: sha512-XWAtwJ6OHO+tj0EKCs0Y2UamnyOxseZWltU4x2U2wh8g4AigdjwvtUjvLP2tqkA/avxHEtzxNaqGq/YGNwckKg==}
     engines: {node: '>=18'}
 
+  character-entities@2.0.2:
+    resolution: {integrity: sha512-shx7oQ0Awen/BRIdkjkvz54PnEEI/EjwXDSIZp86/KKdbafHh1Df/RYGBhn4hbe2+uKC9FnT5UCEdyPz3ai9hQ==}
+
   chokidar@5.0.0:
     resolution: {integrity: sha512-TQMmc3w+5AxjpL8iIiwebF73dRDF4fBIieAqGn9RGCWaEVwQ6Fb2cGe31Yns0RRIzii5goJ1Y7xbMwo1TxMplw==}
     engines: {node: '>= 20.19.0'}
@@ -2131,8 +2134,8 @@ packages:
   js-tokens@4.0.0:
     resolution: {integrity: sha512-RdJUflcE3cUzKiMqQgsCu06FPu9UdIJO0beYbPhHN4k6apgJtifcoCtT9bcxOpYBtpD2kCM6Sbzg4CausW/PKQ==}
 
-  jsdom@31.2.0:
-    resolution: {integrity: sha512-caXr7Roz//+6iDEMOs+qZr0Fs9CPMx2AErFoDQmmGA14mM4iefbbcikeY5odc8OtlqLaObaB/5P1nlgNzkh9RA==}
+  jsdom@31.3.0:
+    resolution: {integrity: sha512-hyf2HAV7ephSEDFJmJDEgNqPb303dTULcAgSJWnbNMzSd1Rcaj/CNZ6NUKnA3b59WvlMnq4jufTJ1x9TNY1fmQ==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
     peerDependencies:
       '@napi-rs/canvas': ^1.0.13
@@ -2822,6 +2825,10 @@ packages:
 
   tough-cookie@6.1.0:
     resolution: {integrity: sha512-FTxc8u8Kl2tz0Lat1u8ksvcy8bwHRyEMawwTWybo51JqaC6O7SvfuhAKg+Ld6VqyIe2QRJBzY9HA7y2WyFRT2w==}
+    engines: {node: '>=16'}
+
+  tough-cookie@6.1.1:
+    resolution: {integrity: sha512-rc1lW5ADTz0l5vDXcz/9SU9ud2n5c3eNyDHOaQjf1Qxiu6F4s/DcyCDRsRQ1E2jrgxrS9ig3WhK50nZtuoQ0Dw==}
     engines: {node: '>=16'}
 
   tr46@7.0.0:
@@ -3847,7 +3854,7 @@ snapshots:
       magicast: 0.5.5
       obug: 3.0.0
       tinyrainbow: 3.2.0
-      vitest: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.11)(@vitest/coverage-istanbul@5.1.2)(jsdom@31.2.0)(msw@3.0.10(@types/node@26.6.11)(typescript@7.0.2)(vite@8.4.2(@types/node@26.6.11)))(vite@8.4.2(@types/node@26.6.11))
+      vitest: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.11)(@vitest/coverage-istanbul@5.1.2)(jsdom@31.3.0)(msw@3.0.10(@types/node@26.6.11)(typescript@7.0.2)(vite@8.4.2(@types/node@26.6.11)))(vite@8.4.2(@types/node@26.6.11))
 
   '@vitest/istanbul-lib-coverage@2.1.1': {}
 
@@ -4077,6 +4084,8 @@ snapshots:
   caniuse-lite@1.0.30001829: {}
 
   chai@6.3.0: {}
+
+  character-entities@2.0.2: {}
 
   chokidar@5.0.0:
     dependencies:
@@ -4919,11 +4928,12 @@ snapshots:
 
   js-tokens@4.0.0: {}
 
-  jsdom@31.2.0:
+  jsdom@31.3.0:
     dependencies:
       '@exodus/bytes': 1.16.0
       bcp-47: 3.0.1
       bcp-47-match: 3.0.0
+      character-entities: 2.0.2
       data-urls: 8.0.0
       decimal.js: 10.6.0
       html-encoding-sniffer: 7.0.0
@@ -4932,7 +4942,7 @@ snapshots:
       parse5: 8.1.1
       parse5-parser-stream: 8.1.1
       saxes: 6.0.0
-      tough-cookie: 6.1.0
+      tough-cookie: 6.1.1
       undici: 8.14.1
       w3c-xmlserializer: 6.0.0
       webidl-conversions: 8.0.1
@@ -5671,6 +5681,10 @@ snapshots:
     dependencies:
       tldts: 7.6.4
 
+  tough-cookie@6.1.1:
+    dependencies:
+      tldts: 7.6.4
+
   tr46@7.0.0:
     dependencies:
       punycode: 2.3.1
@@ -5805,7 +5819,7 @@ snapshots:
       fsevents: 2.3.3
       napi-windows-process-start-time: 0.1.0
 
-  vitest@5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.11)(@vitest/coverage-istanbul@5.1.2)(jsdom@31.2.0)(msw@3.0.10(@types/node@26.6.11)(typescript@7.0.2)(vite@8.4.2(@types/node@26.6.11)))(vite@8.4.2(@types/node@26.6.11)):
+  vitest@5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.11)(@vitest/coverage-istanbul@5.1.2)(jsdom@31.3.0)(msw@3.0.10(@types/node@26.6.11)(typescript@7.0.2)(vite@8.4.2(@types/node@26.6.11)))(vite@8.4.2(@types/node@26.6.11)):
     dependencies:
       '@types/chai': 5.2.3
       '@vitest/mocker': 5.1.2(msw@3.0.10(@types/node@26.6.11)(typescript@7.0.2)(vite@8.4.2(@types/node@26.6.11)))(vite@8.4.2(@types/node@26.6.11))
@@ -5825,7 +5839,7 @@ snapshots:
       '@opentelemetry/api': 1.10.0
       '@types/node': 26.6.11
       '@vitest/coverage-istanbul': 5.1.2(vitest@5.1.2)
-      jsdom: 31.2.0
+      jsdom: 31.3.0
     transitivePeerDependencies:
       - msw
 
